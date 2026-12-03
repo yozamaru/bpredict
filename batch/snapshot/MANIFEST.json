@@ -14,7 +14,7 @@
     },
     "games": {
       "rows": 6498,
-      "sha256": "e089ae275b6a2b011dd050216abc545eafa19da679578ba0e8f7a2c0452db0c4"
+      "sha256": "a0f23e97aadabf980b8b68ff5b3818b4f25d842e2eda88da6edea520b70b7c0e"
     },
     "player_game_stats": {
       "rows": 150990,
@@ -53,7 +53,7 @@
       "sha256": "9046826bf7a9665602eca3d62a0ba1e41c4c0753895096aa893bd18325a4d941"
     }
   },
-  "generated_at": "2026-12-01T19:26:27Z",
+  "generated_at": "2026-12-03T00:37:14Z",
   "max_finished_at": "2026-11-18T12:15:00Z",
   "version": 1
 }

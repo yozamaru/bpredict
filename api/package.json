@@ -21,7 +21,7 @@
   "private": "true",
   "dependencies": {
     "hono": "^4.13.12",
-    "zod": "^4.6.5"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.22.0",
